@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "106762011930",
+    "project_id": "studylockmanagement",
+    "storage_bucket": "studylockmanagement.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106762011930:android:2a7a3bfefc918a99a0d8a3",
+        "android_client_info": {
+          "package_name": "com.studylock.study_lock_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzBDPbiIclhvMbHcoNGJjFQmL9cg2W_Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
